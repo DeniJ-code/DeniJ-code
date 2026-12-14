@@ -118,7 +118,7 @@ Hier liegt kein Quellcode, nur die Beschreibung mit Bildern eines Demo-Kontos (e
 - **Qualität:** rund 4.600 Tests in Next.js, 540 Go-Testfunktionen, tägliche Backups, Watchdog.
 - **Arbeitsweise:** Den Code habe ich nicht von Hand geschrieben, sondern mit Claude Code, einem KI-Coding-Agenten.
   Bei mir lagen das Produkt, die Entscheidungen, die Regeln für den Agenten, Review, Tests und der Betrieb.
-  So lerne ich Backend- und AI-Engineering: an einem echten Produkt mit echten Nutzern.
+  So lerne ich Backend- und AI-Engineering: an einem echten, laufenden Produkt.
 
 ---
 
