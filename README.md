@@ -26,8 +26,8 @@ Personal finance web app with a phone view, an Android app and an MCP server for
 
 <a href="https://github.com/DeniJ-code/personal-ai-hub"><img src="assets/personal-ai-hub-approval.png" alt="Telegram hub: approval buttons for a risky step" width="420"></a>
 
-My self-hosted AI assistants on one small server: a Telegram control center, a learning app with an AI tutor and a radar for freelance jobs.
-<br>*Meine selbst gehosteten KI-Assistenten auf einem kleinen Server.*
+My self-hosted AI assistants on one small server: a Telegram control center where one conductor agent coordinates all the others, a learning app with an AI tutor and a radar for freelance jobs.
+<br>*Meine selbst gehosteten KI-Assistenten auf einem kleinen Server: eine Telegram-Zentrale, in der ein Dirigent-Agent alle anderen koordiniert, eine Lern-App mit KI-Tutor und ein Radar für Freelance-Aufträge.*
 
 `Node.js` `Claude Code CLI` `Telegram Bot API` `Docker` `Tailscale`
 
