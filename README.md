@@ -15,7 +15,7 @@ Go, TypeScript, PostgreSQL, Docker and LLM tools.
 
 <a href="projects/moneyflowr/"><img src="projects/moneyflowr/images/web-dashboard.png" alt="Moneyflowr dashboard" width="100%"></a>
 
-Personal finance web app with a phone view, an Android app and an MCP server for your own AI. Live with real users since 2026.
+Personal finance web app with a phone view, an Android app and an MCP server for your own AI.
 <br>*Finanz-Web-App mit Handy-Ansicht, Android-App und MCP-Server für die eigene KI.*
 
 `Next.js 16` `TypeScript` `Go` `PostgreSQL` `Docker` `GitHub Actions`

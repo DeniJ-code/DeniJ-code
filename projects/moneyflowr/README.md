@@ -92,7 +92,7 @@ cancels the subscription.
 Moneyflowr is my own product, from the idea to production. I did not write the code by hand: it was written together
 with Claude Code, an AI coding agent. My part was the product itself: what to build and why, the design, the rules the
 agent had to follow, reviewing and testing every change, running the server and the legal pages for an EU product.
-This is how I learn backend and AI engineering: on a real product with real users.
+This is how I learn backend and AI engineering: on a real, running product.
 
 ![Goals](images/web-goals.png)
 
