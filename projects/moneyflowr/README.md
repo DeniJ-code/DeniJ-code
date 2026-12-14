@@ -2,7 +2,7 @@
 
 # Moneyflowr — case study
 
-**Personal finance web app with a phone view and an Android wrapper. Designed and built solo (2026).**
+**Personal finance web app with a phone view and an Android wrapper. My own product, built with an AI coding agent (2026).**
 
 This page has no source code. The product, code and brand are not public, so this page shows what I built and how,
 with screenshots of a demo account (made-up data).
@@ -89,9 +89,10 @@ cancels the subscription.
 
 ## How I worked
 
-I built Moneyflowr alone, from idea to production: product decisions, design, backend, frontend, operations and the legal
-pages for an EU product. My AI pair programmer was Claude Code; I set the direction, made the decisions, and reviewed,
-tested and shipped every change.
+Moneyflowr is my own product, from the idea to production. I did not write the code by hand: it was written together
+with Claude Code, an AI coding agent. My part was the product itself: what to build and why, the design, the rules the
+agent had to follow, reviewing and testing every change, running the server and the legal pages for an EU product.
+This is how I learn backend and AI engineering: on a real product with real users.
 
 ![Goals](images/web-goals.png)
 
@@ -100,15 +101,11 @@ tested and shipped every change.
 TypeScript, Next.js 16, React, Tailwind CSS, Prisma, Go, PostgreSQL 16, Docker Compose, Caddy, GitHub Actions, Jest,
 Playwright, Stripe, Resend, Web Push (VAPID), Model Context Protocol, OAuth 2.1, Android TWA (Bubblewrap).
 
-## Contact
-
-for.deni.stuff@gmail.com · [Instagram @deni.dev_ai](https://www.instagram.com/deni.dev_ai/) · [Live: moneyflowr.com](https://moneyflowr.com)
-
 ---
 
 ## 🇩🇪 Deutsch
 
-**Web-App für persönliche Finanzen mit Handy-Ansicht und Android-App. Allein entworfen und gebaut (2026).**
+**Web-App für persönliche Finanzen mit Handy-Ansicht und Android-App. Mein eigenes Produkt, gebaut mit einem KI-Coding-Agenten (2026).**
 Hier liegt kein Quellcode, nur die Beschreibung mit Bildern eines Demo-Kontos (erfundene Daten).
 
 - **Was:** Ausgaben in Sekunden erfassen, Budgets, Fixkosten mit Kündigungsfristen, Konten, Ziele, Schulden, Investments,
@@ -119,7 +116,10 @@ Hier liegt kein Quellcode, nur die Beschreibung mit Bildern eines Demo-Kontos (e
   genau einmal verbucht; Sicherheit (CSP, CSRF, OAuth 2.1 mit PKCE); Datenschutztext, den Tests gegen den Code prüfen;
   barrierefrei nach WCAG 2.2 AA.
 - **Qualität:** rund 4.600 Tests in Next.js, 540 Go-Testfunktionen, tägliche Backups, Watchdog.
-- **Arbeitsweise:** alles allein, von der Idee bis zum Betrieb; Claude Code als KI-Pair-Programmer, Entscheidungen,
-  Review und Auslieferung bei mir.
+- **Arbeitsweise:** Den Code habe ich nicht von Hand geschrieben, sondern mit Claude Code, einem KI-Coding-Agenten.
+  Bei mir lagen das Produkt, die Entscheidungen, die Regeln für den Agenten, Review, Tests und der Betrieb.
+  So lerne ich Backend- und AI-Engineering: an einem echten Produkt mit echten Nutzern.
 
-Kontakt: for.deni.stuff@gmail.com · [Instagram @deni.dev_ai](https://www.instagram.com/deni.dev_ai/)
+---
+
+for.deni.stuff@gmail.com · [Instagram @deni.dev_ai](https://www.instagram.com/deni.dev_ai/) · [moneyflowr.com](https://moneyflowr.com)
